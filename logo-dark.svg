@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1823" height="246" viewBox="0 0 1823 246" role="img" aria-label="Highway Brawlers">
+<title>Highway Brawlers logo, helmet beside the name</title>
+
+<g transform="translate(4.0 4.0) scale(0.224609)"><clipPath id="iconMask"><rect width="1024" height="1024" rx="229"/></clipPath><g clip-path="url(#iconMask)">
+  <!-- Highway Brawlers app icon, concept B "Scuffed visor" (R2, approved 25 Oct 2026). Master 1024 x 1024, full bleed, no mask, no text.
+       Drawn by hand in SVG by the Planner Agent (Encircle Technologies, own work). Four groups map to the four Icon Composer layers:
+       layer-bg, layer-shell, layer-visor, layer-glare. Colours: docs/design/README.md tokens and the player's default helmet #FAC71A. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0561F"/>
+      <stop offset="0.38" stop-color="#C23A16"/>
+      <stop offset="0.72" stop-color="#3A1422"/>
+      <stop offset="1" stop-color="#0E0A16"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.56" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFC83D" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#FFC83D" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFC83D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell" x1="0.15" y1="0.1" x2="0.85" y2="0.95">
+      <stop offset="0" stop-color="#FFE48A"/>
+      <stop offset="0.35" stop-color="#FAC71A"/>
+      <stop offset="0.8" stop-color="#E3A20F"/>
+      <stop offset="1" stop-color="#B9790A"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A1E4A"/>
+      <stop offset="0.35" stop-color="#B8402A"/>
+      <stop offset="0.75" stop-color="#FF7A45"/>
+      <stop offset="1" stop-color="#FFD66B"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3D3354"/>
+      <stop offset="1" stop-color="#160F22"/>
+    </linearGradient>
+    <linearGradient id="visorTint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E0A16" stop-opacity="0.0"/>
+      <stop offset="1" stop-color="#0E0A16" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="formShadow" cx="0.22" cy="0.86" r="0.62">
+      <stop offset="0" stop-color="#8A5205" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#8A5205" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8A5205" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="shellClip">
+      <path d="M262 690 C215 520 270 262 470 190 C640 130 822 222 852 410 C870 520 882 640 822 760 C792 815 732 842 640 842 L380 832 C320 828 282 772 262 690 Z"/>
+    </clipPath>
+    <clipPath id="visorClip">
+      <path d="M498 402 C560 338 762 330 850 382 C868 452 870 532 860 594 C760 626 600 630 530 604 C478 562 468 452 498 402 Z"/>
+    </clipPath>
+  </defs>
+
+  <g id="layer-bg">
+    <rect width="1024" height="1024" fill="url(#bg)"/>
+    <circle cx="560" cy="500" r="470" fill="url(#halo)"/>
+    <!-- three low speed streaks behind the helmet, bottom left, ink at low opacity -->
+    <g stroke="#0E0A16" stroke-linecap="round" opacity="0.28">
+      <line x1="40" y1="760" x2="250" y2="760" stroke-width="22"/>
+      <line x1="90" y1="820" x2="300" y2="820" stroke-width="16"/>
+      <line x1="20" y1="700" x2="200" y2="700" stroke-width="12"/>
+    </g>
+  </g>
+
+  <g id="helmet" transform="translate(512 512) rotate(-6) scale(1.08) translate(-556 -516)">
+  <g id="layer-shell">
+    <!-- ink outline: the comic-panel border; keeps the yellow shell apart from the orange corner at 29 pt -->
+    <path d="M262 690 C215 520 270 262 470 190 C640 130 822 222 852 410 C870 520 882 640 822 760 C792 815 732 842 640 842 L380 832 C320 828 282 772 262 690 Z"
+          fill="#0E0A16" stroke="#0E0A16" stroke-width="36" stroke-linejoin="round"/>
+    <path d="M262 690 C215 520 270 262 470 190 C640 130 822 222 852 410 C870 520 882 640 822 760 C792 815 732 842 640 842 L380 832 C320 828 282 772 262 690 Z" fill="url(#shell)"/>
+    <g clip-path="url(#shellClip)">
+      <!-- form shadow on the back and the lower half -->
+      <rect x="200" y="160" width="700" height="700" fill="url(#formShadow)"/>
+      <!-- gold rim light along the front edge -->
+      <path d="M826 300 C880 420 892 600 830 770" fill="none" stroke="#FFF1B8" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+      <!-- neck roll and lower trim -->
+      <path d="M250 742 C330 800 560 822 840 772 L860 900 L240 900 Z" fill="#1E1630"/>
+      <path d="M262 742 C340 792 560 812 836 766" fill="none" stroke="#3D3354" stroke-width="8"/>
+      <!-- chin vents -->
+      <rect x="742" y="664" width="66" height="16" rx="8" fill="#0E0A16" transform="rotate(-12 775 672)"/>
+      <rect x="736" y="700" width="58" height="16" rx="8" fill="#0E0A16" transform="rotate(-12 765 708)"/>
+      <!-- the scuff: three scrapes across the dome, dark grooves with a pale lip -->
+      <g stroke-linecap="round" fill="none">
+        <path d="M318 392 L478 300" stroke="#7A4A06" stroke-width="13"/>
+        <path d="M324 402 L484 310" stroke="#FFF4C8" stroke-width="4" opacity="0.9"/>
+        <path d="M350 438 L470 368" stroke="#7A4A06" stroke-width="9"/>
+        <path d="M355 446 L475 376" stroke="#FFF4C8" stroke-width="3" opacity="0.9"/>
+        <path d="M392 464 L452 430" stroke="#7A4A06" stroke-width="6"/>
+      </g>
+      <!-- dome highlight -->
+      <path d="M400 236 C500 196 620 196 700 236" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" opacity="0.45"/>
+    </g>
+  </g>
+
+  <g id="layer-visor">
+    <!-- visor gasket -->
+    <path d="M498 402 C560 338 762 330 850 382 C868 452 870 532 860 594 C760 626 600 630 530 604 C478 562 468 452 498 402 Z"
+          fill="#0E0A16" stroke="#0E0A16" stroke-width="30" stroke-linejoin="round"/>
+    <g clip-path="url(#visorClip)">
+      <!-- the reflection: a sunset highway with a rival ahead -->
+      <rect x="460" y="320" width="420" height="232" fill="url(#sky)"/>
+      <circle cx="712" cy="540" r="40" fill="#FFF1B8"/>
+      <path d="M460 546 Q680 528 880 544 L880 640 L460 640 Z" fill="#1E1630"/>
+      <path d="M704 537 L548 640 L872 640 Z" fill="url(#road)"/>
+      <path d="M704 540 L706 640" stroke="#FFC83D" stroke-width="5" stroke-dasharray="14 12" opacity="0.9"/>
+      <!-- rival rider seen from behind -->
+      <g transform="translate(728 560) scale(0.9)">
+        <rect x="-7" y="10" width="14" height="22" rx="5" fill="#0E0A16"/>
+        <path d="M-13 -2 L13 -2 L10 16 L-10 16 Z" fill="#0E0A16"/>
+        <circle cx="0" cy="-9" r="9" fill="#0E0A16"/>
+        <circle cx="0" cy="26" r="4" fill="#FF4D4D"/>
+      </g>
+      <rect x="460" y="320" width="420" height="320" fill="url(#visorTint)"/>
+    </g>
+    <!-- visor pivot -->
+    <circle cx="474" cy="500" r="30" fill="#2C2340" stroke="#0E0A16" stroke-width="10"/>
+    <circle cx="466" cy="492" r="9" fill="#9A91AE"/>
+  </g>
+
+  <g id="layer-glare" clip-path="url(#visorClip)">
+    <path d="M520 380 L610 352 L560 470 L512 470 Z" fill="#FFFFFF" opacity="0.30"/>
+    <path d="M628 348 L664 344 L608 452 L590 452 Z" fill="#FFFFFF" opacity="0.20"/>
+    <path d="M540 368 C620 342 740 338 830 372" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  </g>
+</g></g>
+<path fill="#000000" fill-rule="evenodd" fill-opacity="0.55" d="M331.8 48.0L345.0 48.0L336.1 89.8L362.5 89.8L371.4 48.0L400.0 48.0L379.9 142.6L361.2 158.0L348.0 158.0L356.9 116.2L330.5 116.2L321.6 158.0L293.0 158.0L313.1 63.4ZM428.6 48.0L441.8 48.0L421.7 142.6L403.0 158.0L389.8 158.0L409.9 63.4ZM470.4 48.0L538.6 48.0L533.0 74.3L478.0 74.3L465.8 131.7L492.2 131.7L496.0 114.0L485.0 114.0L489.6 92.1L529.2 92.1L518.5 142.6L499.8 158.0L431.6 158.0L451.7 63.4ZM567.2 48.0L580.4 48.0L571.5 89.8L597.9 89.8L606.8 48.0L635.4 48.0L615.3 142.6L596.6 158.0L583.4 158.0L592.3 116.2L565.9 116.2L557.0 158.0L528.4 158.0L548.5 63.4ZM664.0 48.0L677.2 48.0L659.4 131.7L681.4 131.7L692.2 81.0L720.8 81.0L710.0 131.7L732.0 131.7L749.8 48.0L778.4 48.0L758.3 142.6L739.6 158.0L625.2 158.0L645.3 63.4ZM822.4 48.0L873.0 48.0L852.9 142.6L834.2 158.0L821.0 158.0L828.0 125.0L797.2 125.0L790.2 158.0L761.6 158.0L777.0 85.4ZM807.5 76.5L838.3 76.5L833.6 98.7L802.8 98.7ZM897.2 48.0L910.4 48.0L907.1 63.4L915.9 94.3L937.9 63.4L941.2 48.0L969.8 48.0L955.3 116.2L925.6 116.2L920.0 142.6L901.3 158.0L888.1 158.0L897.0 116.2L867.3 116.2L878.5 63.4ZM1029.2 48.0L1086.4 48.0L1096.8 61.2L1089.3 96.4L1078.0 103.0L1086.5 109.6L1079.5 142.6L1060.8 158.0L990.4 158.0L1010.5 63.4ZM1036.8 74.3L1065.4 74.3L1061.2 93.8L1032.6 93.8ZM1028.7 112.2L1057.3 112.2L1053.2 131.7L1024.6 131.7ZM1128.2 48.0L1198.6 48.0L1186.0 107.4L1173.1 116.2L1182.2 125.0L1178.5 142.6L1159.8 158.0L1146.6 158.0L1152.7 129.4L1124.1 129.4L1118.0 158.0L1089.4 158.0L1109.5 63.4ZM1135.8 74.3L1164.4 74.3L1158.3 103.1L1129.7 103.1ZM1247.0 48.0L1297.6 48.0L1277.5 142.6L1258.8 158.0L1245.6 158.0L1252.6 125.0L1221.8 125.0L1214.8 158.0L1186.2 158.0L1201.6 85.4ZM1232.1 76.5L1262.9 76.5L1258.2 98.7L1227.4 98.7ZM1319.6 48.0L1332.8 48.0L1315.0 131.7L1337.0 131.7L1347.8 81.0L1376.4 81.0L1365.6 131.7L1387.6 131.7L1405.4 48.0L1434.0 48.0L1413.9 142.6L1395.2 158.0L1280.8 158.0L1300.9 63.4ZM1462.6 48.0L1475.8 48.0L1458.0 131.7L1499.8 131.7L1497.5 142.6L1478.8 158.0L1423.8 158.0L1443.9 63.4ZM1546.2 48.0L1605.6 48.0L1600.0 74.3L1553.8 74.3L1550.5 89.8L1587.9 89.8L1582.3 116.2L1544.9 116.2L1541.6 131.7L1587.8 131.7L1585.5 142.6L1566.8 158.0L1507.4 158.0L1527.5 63.4ZM1634.2 48.0L1704.6 48.0L1692.0 107.4L1679.1 116.2L1688.2 125.0L1684.5 142.6L1665.8 158.0L1652.6 158.0L1658.7 129.4L1630.1 129.4L1624.0 158.0L1595.4 158.0L1615.5 63.4ZM1641.8 74.3L1670.4 74.3L1664.3 103.1L1635.7 103.1ZM1733.2 48.0L1801.4 48.0L1795.8 74.3L1740.8 74.3L1737.5 89.8L1792.5 89.8L1781.3 142.6L1762.6 158.0L1694.4 158.0L1700.0 131.7L1755.0 131.7L1758.3 116.2L1703.3 116.2L1714.5 63.4ZM283.0 174.0L1818.0 174.0L1804.0 204.0L276.6 204.0Z"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M324.8 41.0L338.0 41.0L329.1 82.8L355.5 82.8L364.4 41.0L393.0 41.0L372.9 135.6L354.2 151.0L341.0 151.0L349.9 109.2L323.5 109.2L314.6 151.0L286.0 151.0L306.1 56.4ZM421.6 41.0L434.8 41.0L414.7 135.6L396.0 151.0L382.8 151.0L402.9 56.4ZM463.4 41.0L531.6 41.0L526.0 67.3L471.0 67.3L458.8 124.7L485.2 124.7L489.0 107.0L478.0 107.0L482.6 85.1L522.2 85.1L511.5 135.6L492.8 151.0L424.6 151.0L444.7 56.4ZM560.2 41.0L573.4 41.0L564.5 82.8L590.9 82.8L599.8 41.0L628.4 41.0L608.3 135.6L589.6 151.0L576.4 151.0L585.3 109.2L558.9 109.2L550.0 151.0L521.4 151.0L541.5 56.4ZM657.0 41.0L670.2 41.0L652.4 124.7L674.4 124.7L685.2 74.0L713.8 74.0L703.0 124.7L725.0 124.7L742.8 41.0L771.4 41.0L751.3 135.6L732.6 151.0L618.2 151.0L638.3 56.4ZM815.4 41.0L866.0 41.0L845.9 135.6L827.2 151.0L814.0 151.0L821.0 118.0L790.2 118.0L783.2 151.0L754.6 151.0L770.0 78.4ZM800.5 69.5L831.3 69.5L826.6 91.7L795.8 91.7ZM890.2 41.0L903.4 41.0L900.1 56.4L908.9 87.3L930.9 56.4L934.2 41.0L962.8 41.0L948.3 109.2L918.6 109.2L913.0 135.6L894.3 151.0L881.1 151.0L890.0 109.2L860.3 109.2L871.5 56.4Z"/>
+<path fill="#FFC83D" fill-rule="evenodd" d="M1022.2 41.0L1079.4 41.0L1089.8 54.2L1082.3 89.4L1071.0 96.0L1079.5 102.6L1072.5 135.6L1053.8 151.0L983.4 151.0L1003.5 56.4ZM1029.8 67.3L1058.4 67.3L1054.2 86.8L1025.6 86.8ZM1021.7 105.2L1050.3 105.2L1046.2 124.7L1017.6 124.7ZM1121.2 41.0L1191.6 41.0L1179.0 100.4L1166.1 109.2L1175.2 118.0L1171.5 135.6L1152.8 151.0L1139.6 151.0L1145.7 122.4L1117.1 122.4L1111.0 151.0L1082.4 151.0L1102.5 56.4ZM1128.8 67.3L1157.4 67.3L1151.3 96.1L1122.7 96.1ZM1240.0 41.0L1290.6 41.0L1270.5 135.6L1251.8 151.0L1238.6 151.0L1245.6 118.0L1214.8 118.0L1207.8 151.0L1179.2 151.0L1194.6 78.4ZM1225.1 69.5L1255.9 69.5L1251.2 91.7L1220.4 91.7ZM1312.6 41.0L1325.8 41.0L1308.0 124.7L1330.0 124.7L1340.8 74.0L1369.4 74.0L1358.6 124.7L1380.6 124.7L1398.4 41.0L1427.0 41.0L1406.9 135.6L1388.2 151.0L1273.8 151.0L1293.9 56.4ZM1455.6 41.0L1468.8 41.0L1451.0 124.7L1492.8 124.7L1490.5 135.6L1471.8 151.0L1416.8 151.0L1436.9 56.4ZM1539.2 41.0L1598.6 41.0L1593.0 67.3L1546.8 67.3L1543.5 82.8L1580.9 82.8L1575.3 109.2L1537.9 109.2L1534.6 124.7L1580.8 124.7L1578.5 135.6L1559.8 151.0L1500.4 151.0L1520.5 56.4ZM1627.2 41.0L1697.6 41.0L1685.0 100.4L1672.1 109.2L1681.2 118.0L1677.5 135.6L1658.8 151.0L1645.6 151.0L1651.7 122.4L1623.1 122.4L1617.0 151.0L1588.4 151.0L1608.5 56.4ZM1634.8 67.3L1663.4 67.3L1657.3 96.1L1628.7 96.1ZM1726.2 41.0L1794.4 41.0L1788.8 67.3L1733.8 67.3L1730.5 82.8L1785.5 82.8L1774.3 135.6L1755.6 151.0L1687.4 151.0L1693.0 124.7L1748.0 124.7L1751.3 109.2L1696.3 109.2L1707.5 56.4Z"/>
+<path fill="#E9481B" fill-rule="evenodd" d="M276.0 167.0L1811.0 167.0L1797.0 197.0L269.6 197.0Z"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M316.0 178.4L362.0 178.4L360.0 185.6L314.0 185.6ZM394.0 178.4L440.0 178.4L438.0 185.6L392.0 185.6ZM472.0 178.4L518.0 178.4L516.0 185.6L470.0 185.6ZM550.0 178.4L596.0 178.4L594.0 185.6L548.0 185.6ZM628.0 178.4L674.0 178.4L672.0 185.6L626.0 185.6ZM706.0 178.4L752.0 178.4L750.0 185.6L704.0 185.6ZM784.0 178.4L830.0 178.4L828.0 185.6L782.0 185.6ZM862.0 178.4L908.0 178.4L906.0 185.6L860.0 185.6ZM940.0 178.4L986.0 178.4L984.0 185.6L938.0 185.6ZM1018.0 178.4L1064.0 178.4L1062.0 185.6L1016.0 185.6ZM1096.0 178.4L1142.0 178.4L1140.0 185.6L1094.0 185.6ZM1174.0 178.4L1220.0 178.4L1218.0 185.6L1172.0 185.6ZM1252.0 178.4L1298.0 178.4L1296.0 185.6L1250.0 185.6ZM1330.0 178.4L1376.0 178.4L1374.0 185.6L1328.0 185.6ZM1408.0 178.4L1454.0 178.4L1452.0 185.6L1406.0 185.6ZM1486.0 178.4L1532.0 178.4L1530.0 185.6L1484.0 185.6ZM1564.0 178.4L1610.0 178.4L1608.0 185.6L1562.0 185.6ZM1642.0 178.4L1688.0 178.4L1686.0 185.6L1640.0 185.6ZM1720.0 178.4L1766.0 178.4L1764.0 185.6L1718.0 185.6Z"/>
+</svg>
